@@ -6,7 +6,7 @@ from pathlib import Path
 # User-Agent fijo e identificable (Bloque 1, sección 4.6). No se rota.
 USER_AGENT = (
     "JusticiaTransparente/1.0 "
-    "(+https://datalabitam.github.io/justicia-transparente; datalabitam@gmail.com)"
+    "(+https://github.com/lespam/justicia-transparente; leslie@dollarscholars.org)"
 )
 
 DATABASE_URL = os.environ.get("DATABASE_URL", "postgresql:///justicia")

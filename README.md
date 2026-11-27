@@ -61,7 +61,8 @@ To maintain data integrity, all contributors must follow these protocols when id
 ### License & Credits
 This repository is an independent continuation maintained by Leslie Brenes. It is based on the original **Datalab ITAM** project, which remains archived at [`DatalabITAM/justicia-transparente`](https://github.com/DatalabITAM/justicia-transparente).
 * Any use of this work must credit the **Datalab ITAM – Justicia Transparente Team** for the original project.
-* The license for the new code (`pipeline/`) will be set in a `LICENSE` file.
+* The new code in `pipeline/` is licensed under [Apache 2.0](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/LICENSE). See also [`NOTICE`](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/NOTICE).
+* Contact: leslie@dollarscholars.org
 
 ---
 
@@ -120,4 +121,5 @@ Para garantizar la persistencia y veracidad de la información a través del tie
 ### Licencia y Créditos
 Este repositorio es una continuación independiente mantenida por Leslie Brenes. Se basa en el proyecto original del **Datalab ITAM**, que queda archivado en [`DatalabITAM/justicia-transparente`](https://github.com/DatalabITAM/justicia-transparente).
 * Todo uso de este trabajo debe dar crédito al **Datalab ITAM – Equipo de Justicia Transparente** por el proyecto original.
-* La licencia del código nuevo (`pipeline/`) se definirá en un archivo `LICENSE`.
+* El código nuevo de `pipeline/` tiene licencia [Apache 2.0](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/LICENSE). Ver también [`NOTICE`](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/NOTICE).
+* Contacto: leslie@dollarscholars.org

@@ -177,7 +177,7 @@ Un solo sistema es más fácil de operar para el equipo. Se migraría a OpenSear
 
 ### 4.6 Cosecha responsable
 
-- **User-Agent fijo e identificable**, con contacto: `JusticiaTransparente/1.0 (+https://datalabitam.github.io/justicia-transparente; datalabitam@gmail.com)`.
+- **User-Agent fijo e identificable**, con contacto: `JusticiaTransparente/1.0 (+https://github.com/lespam/justicia-transparente; leslie@dollarscholars.org)`.
 - `robots.txt` se revisa en cada ejecución. Si una ruta está bloqueada, no se cosecha y se registra.
 - Límite por host: 1 solicitud cada 2–5 s, ejecución de noche (hora del centro de México) y respeto del encabezado `Retry-After`.
 - Reintentos con backoff exponencial y variación aleatoria. Si el portal sigue fallando, se abre un *circuit breaker* para ese host.
