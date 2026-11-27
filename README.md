@@ -19,10 +19,12 @@ The data collection lifecycle is managed via automated web scraping. Implementat
 
 ### Production Pipeline (`pipeline/`)
 A new pipeline harvests, processes, indexes and publishes rulings from the 32 state Judiciaries. It currently covers Nuevo León (criminal matters).
+* [**00 · Progress**](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/docs/00-avance.md): where the project is and what comes next.
 * [**01 · Architecture**](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/docs/01-arquitectura.md): data flow, technology stack and design decisions.
 * [**02 · Database schema**](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/docs/02-esquema.md): PostgreSQL tables, work queue and Spanish full-text search.
 * [**03a · Harvesting**](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/docs/03a-cosecha.md): incremental scraper with a responsible-harvesting policy.
 * [**03b · Processing**](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/docs/03b-procesamiento.md): text extraction, metadata and masking of personal data.
+* [**03c · API**](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/docs/03c-api.md): public search API (FastAPI).
 
 Documentation is in Spanish.
 
@@ -81,10 +83,12 @@ El proceso de recopilación de datos se realiza mediante web scraping. Puedes co
 
 ### Pipeline de Producción (`pipeline/`)
 Un pipeline nuevo cosecha, procesa, indexa y publica sentencias de los 32 Poderes Judiciales estatales. Hoy cubre Nuevo León (materia penal).
+* [**00 · Avance**](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/docs/00-avance.md): dónde está el proyecto y qué sigue.
 * [**01 · Arquitectura**](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/docs/01-arquitectura.md): flujo de datos, stack tecnológico y decisiones de diseño.
 * [**02 · Esquema de base de datos**](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/docs/02-esquema.md): tablas de PostgreSQL, cola de trabajo y búsqueda en español.
 * [**03a · Cosecha**](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/docs/03a-cosecha.md): scraper incremental con política de cosecha responsable.
 * [**03b · Procesamiento**](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/docs/03b-procesamiento.md): extracción de texto, metadatos y enmascaramiento de datos personales.
+* [**03c · API**](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/docs/03c-api.md): API pública de búsqueda (FastAPI).
 
 ### Recursos del Repositorio
 * [**Sitio original (archivado)**](https://datalabitam.github.io/justicia-transparente/): página del proyecto de Datalab ITAM.

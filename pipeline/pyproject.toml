@@ -16,6 +16,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=8", "pytest-asyncio>=0.23"]
+api = ["fastapi>=0.115", "uvicorn>=0.30"]
 # Enmascaramiento de nombres. Necesario para el comando `procesar`.
 nlp = [
     "spacy>=3.8,<3.9",

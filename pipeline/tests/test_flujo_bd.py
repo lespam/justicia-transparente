@@ -5,41 +5,18 @@ Requiere TEST_ADMIN_DSN, una conexión con permiso para crear bases de datos:
 Cada prueba usa una base nueva con la migración 001 aplicada.
 """
 
-import os
-import uuid
-from pathlib import Path
 
-import asyncpg
 import pytest
 
 from justicia.core.almacen import AlmacenLocal
-from justicia.core.db import Repositorio
 from justicia.flows.cosecha import descargar, descubrir
 
 from .portal_nl import PortalFalso, Sentencia
 from .test_unidades import Reloj
 
-ADMIN = os.environ.get("TEST_ADMIN_DSN")
+from .conftest import ADMIN
+
 pytestmark = pytest.mark.skipif(not ADMIN, reason="TEST_ADMIN_DSN no definido")
-ESQUEMA = Path(__file__).parents[1] / "sql" / "001_esquema_inicial.sql"
-
-
-@pytest.fixture
-async def repo():
-    nombre = f"jt_prueba_{uuid.uuid4().hex[:8]}"
-    admin = await asyncpg.connect(ADMIN)
-    await admin.execute(f"CREATE DATABASE {nombre}")
-    dsn = ADMIN.rsplit("/", 1)[0] + f"/{nombre}"
-    try:
-        c = await asyncpg.connect(dsn)
-        await c.execute(ESQUEMA.read_text())
-        await c.close()
-        r = await Repositorio.conectar(dsn)
-        yield r
-        await r.cerrar()
-    finally:
-        await admin.execute(f"DROP DATABASE {nombre} WITH (FORCE)")
-        await admin.close()
 
 
 def portal() -> PortalFalso:
