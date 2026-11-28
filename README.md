@@ -19,12 +19,12 @@ The data collection lifecycle is managed via automated web scraping. Implementat
 
 ### Production Pipeline (`pipeline/`)
 A new pipeline harvests, processes, indexes and publishes rulings from the 32 state Judiciaries. It currently covers Nuevo León (criminal matters).
-* [**00 · Progress**](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/docs/00-avance.md): where the project is and what comes next.
-* [**01 · Architecture**](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/docs/01-arquitectura.md): data flow, technology stack and design decisions.
-* [**02 · Database schema**](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/docs/02-esquema.md): PostgreSQL tables, work queue and Spanish full-text search.
-* [**03a · Harvesting**](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/docs/03a-cosecha.md): incremental scraper with a responsible-harvesting policy.
-* [**03b · Processing**](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/docs/03b-procesamiento.md): text extraction, metadata and masking of personal data.
-* [**03c · API**](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/docs/03c-api.md): public search API (FastAPI).
+* [**00 · Progress**](https://github.com/lespam/justicia-transparente/blob/gh-pages/pipeline/docs/00-avance.md): where the project is and what comes next.
+* [**01 · Architecture**](https://github.com/lespam/justicia-transparente/blob/gh-pages/pipeline/docs/01-arquitectura.md): data flow, technology stack and design decisions.
+* [**02 · Database schema**](https://github.com/lespam/justicia-transparente/blob/gh-pages/pipeline/docs/02-esquema.md): PostgreSQL tables, work queue and Spanish full-text search.
+* [**03a · Harvesting**](https://github.com/lespam/justicia-transparente/blob/gh-pages/pipeline/docs/03a-cosecha.md): incremental scraper with a responsible-harvesting policy.
+* [**03b · Processing**](https://github.com/lespam/justicia-transparente/blob/gh-pages/pipeline/docs/03b-procesamiento.md): text extraction, metadata and masking of personal data.
+* [**03c · API**](https://github.com/lespam/justicia-transparente/blob/gh-pages/pipeline/docs/03c-api.md): public search API (FastAPI).
 
 Documentation is in Spanish.
 
@@ -63,7 +63,7 @@ To maintain data integrity, all contributors must follow these protocols when id
 ### License & Credits
 This repository is an independent continuation maintained by Leslie Brenes. It is based on the original **Datalab ITAM** project, which remains archived at [`DatalabITAM/justicia-transparente`](https://github.com/DatalabITAM/justicia-transparente).
 * Any use of this work must credit the **Datalab ITAM – Justicia Transparente Team** for the original project.
-* The new code in `pipeline/` is licensed under [Apache 2.0](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/LICENSE). See also [`NOTICE`](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/NOTICE).
+* The new code in `pipeline/` is licensed under [Apache 2.0](https://github.com/lespam/justicia-transparente/blob/gh-pages/pipeline/LICENSE). See also [`NOTICE`](https://github.com/lespam/justicia-transparente/blob/gh-pages/pipeline/NOTICE).
 * Contact: leslie@dollarscholars.org
 
 ---
@@ -83,12 +83,12 @@ El proceso de recopilación de datos se realiza mediante web scraping. Puedes co
 
 ### Pipeline de Producción (`pipeline/`)
 Un pipeline nuevo cosecha, procesa, indexa y publica sentencias de los 32 Poderes Judiciales estatales. Hoy cubre Nuevo León (materia penal).
-* [**00 · Avance**](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/docs/00-avance.md): dónde está el proyecto y qué sigue.
-* [**01 · Arquitectura**](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/docs/01-arquitectura.md): flujo de datos, stack tecnológico y decisiones de diseño.
-* [**02 · Esquema de base de datos**](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/docs/02-esquema.md): tablas de PostgreSQL, cola de trabajo y búsqueda en español.
-* [**03a · Cosecha**](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/docs/03a-cosecha.md): scraper incremental con política de cosecha responsable.
-* [**03b · Procesamiento**](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/docs/03b-procesamiento.md): extracción de texto, metadatos y enmascaramiento de datos personales.
-* [**03c · API**](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/docs/03c-api.md): API pública de búsqueda (FastAPI).
+* [**00 · Avance**](https://github.com/lespam/justicia-transparente/blob/gh-pages/pipeline/docs/00-avance.md): dónde está el proyecto y qué sigue.
+* [**01 · Arquitectura**](https://github.com/lespam/justicia-transparente/blob/gh-pages/pipeline/docs/01-arquitectura.md): flujo de datos, stack tecnológico y decisiones de diseño.
+* [**02 · Esquema de base de datos**](https://github.com/lespam/justicia-transparente/blob/gh-pages/pipeline/docs/02-esquema.md): tablas de PostgreSQL, cola de trabajo y búsqueda en español.
+* [**03a · Cosecha**](https://github.com/lespam/justicia-transparente/blob/gh-pages/pipeline/docs/03a-cosecha.md): scraper incremental con política de cosecha responsable.
+* [**03b · Procesamiento**](https://github.com/lespam/justicia-transparente/blob/gh-pages/pipeline/docs/03b-procesamiento.md): extracción de texto, metadatos y enmascaramiento de datos personales.
+* [**03c · API**](https://github.com/lespam/justicia-transparente/blob/gh-pages/pipeline/docs/03c-api.md): API pública de búsqueda (FastAPI).
 
 ### Recursos del Repositorio
 * [**Sitio original (archivado)**](https://datalabitam.github.io/justicia-transparente/): página del proyecto de Datalab ITAM.
@@ -125,5 +125,5 @@ Para garantizar la persistencia y veracidad de la información a través del tie
 ### Licencia y Créditos
 Este repositorio es una continuación independiente mantenida por Leslie Brenes. Se basa en el proyecto original del **Datalab ITAM**, que queda archivado en [`DatalabITAM/justicia-transparente`](https://github.com/DatalabITAM/justicia-transparente).
 * Todo uso de este trabajo debe dar crédito al **Datalab ITAM – Equipo de Justicia Transparente** por el proyecto original.
-* El código nuevo de `pipeline/` tiene licencia [Apache 2.0](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/LICENSE). Ver también [`NOTICE`](https://github.com/lespam/justicia-transparente/blob/claude/justicia-transparente-v2elom/pipeline/NOTICE).
+* El código nuevo de `pipeline/` tiene licencia [Apache 2.0](https://github.com/lespam/justicia-transparente/blob/gh-pages/pipeline/LICENSE). Ver también [`NOTICE`](https://github.com/lespam/justicia-transparente/blob/gh-pages/pipeline/NOTICE).
 * Contacto: leslie@dollarscholars.org
