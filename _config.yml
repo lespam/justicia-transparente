@@ -23,8 +23,8 @@ email: datalabitam@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   Queremos igualdad. Queremos transparencia. Queremos justicia.
 baseurl: "/justicia-transparente/" # the subpath of your site, e.g. /blog
-domain: "datalabitam.github.io"
-url: "https://datalabitam.github.io" # the base hostname & protocol for your site, e.g. http://example.com
+domain: "lesliedickinson.dev"
+url: "https://lesliedickinson.dev" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: datalabitam
 github_username:  datalabitam
 
