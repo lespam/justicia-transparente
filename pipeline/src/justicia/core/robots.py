@@ -24,16 +24,17 @@ class Regla:
 
 
 class ReglasRobots:
-    def __init__(self, reglas: list[Regla]):
+    def __init__(self, reglas: list[Regla], motivo: str | None = None):
         self.reglas = reglas
+        self.motivo = motivo   # si existe: se bloqueó todo porque robots.txt no respondió
 
     @classmethod
     def permitir_todo(cls) -> "ReglasRobots":
         return cls([])
 
     @classmethod
-    def bloquear_todo(cls) -> "ReglasRobots":
-        return cls([Regla.crear(False, "/")])
+    def bloquear_todo(cls, motivo: str | None = None) -> "ReglasRobots":
+        return cls([Regla.crear(False, "/")], motivo)
 
     @classmethod
     def desde_texto(cls, texto: str, agente: str) -> "ReglasRobots":

@@ -8,7 +8,8 @@ import pytest
 from justicia.adapters.nuevo_leon import id_archivo, url_archivo
 from justicia.core.almacen import AlmacenLocal
 from justicia.core.fechas import parse_fecha
-from justicia.core.http import BloqueadoPorRobots, CircuitoAbierto, ClienteCortes, ReintentosAgotados
+from justicia.core.http import (BloqueadoPorRobots, CircuitoAbierto, ClienteCortes,
+                                ReintentosAgotados, RobotsInalcanzable)
 from justicia.core.robots import ReglasRobots
 
 from .portal_nl import ROBOTS
@@ -119,9 +120,11 @@ async def test_robots_bloquea_y_audita():
 
 async def test_robots_inalcanzable_bloquea_todo():
     reloj = Reloj()
-    async with cliente(lambda r: httpx.Response(503), reloj, max_intentos=2) as c:
-        with pytest.raises(BloqueadoPorRobots):
+    auditoria = []
+    async with cliente(lambda r: httpx.Response(503), reloj, auditoria, max_intentos=2) as c:
+        with pytest.raises(RobotsInalcanzable):
             await c.get("https://h.mx/a")
+    assert auditoria[-1].error.startswith("robots.txt inalcanzable")
 
 
 async def test_404_no_se_reintenta():

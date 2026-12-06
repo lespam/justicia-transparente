@@ -51,6 +51,14 @@ class BloqueadoPorRobots(ErrorCosecha):
     pass
 
 
+class RobotsInalcanzable(BloqueadoPorRobots):
+    """No se pudo leer robots.txt; por RFC 9309 se asume que todo está bloqueado.
+
+    En la práctica casi siempre significa que el portal no responde desde esta
+    red (por ejemplo, porque bloquea IPs de fuera de México).
+    """
+
+
 class ReintentosAgotados(ErrorCosecha):
     pass
 
@@ -124,9 +132,11 @@ class ClienteCortes:
         reglas = await self._reglas(partes.scheme, host)
         ruta = partes.path + (f"?{partes.query}" if partes.query else "")
         if not reglas.permite(ruta or "/"):
+            motivo = (f"robots.txt inalcanzable: {reglas.motivo}" if reglas.motivo
+                      else "bloqueada por robots.txt")
             await self._auditar(RegistroSolicitud(
-                metodo, url, permitida_robots=False, error="bloqueada por robots.txt"))
-            raise BloqueadoPorRobots(url)
+                metodo, url, permitida_robots=False, error=motivo[:500]))
+            raise (RobotsInalcanzable if reglas.motivo else BloqueadoPorRobots)(url)
         return await self._enviar(metodo, url, host, **kw)
 
     def circuito_abierto_hasta(self, host: str) -> datetime | None:
@@ -151,9 +161,9 @@ class ClienteCortes:
                     reglas = ReglasRobots.permitir_todo()
                 else:
                     raise
-            except ReintentosAgotados:
+            except ReintentosAgotados as e:
                 # RFC 9309: inalcanzable = asumir que todo está bloqueado.
-                reglas = ReglasRobots.bloquear_todo()
+                reglas = ReglasRobots.bloquear_todo(motivo=str(e))
             self._robots[host] = reglas
         return self._robots[host]
 

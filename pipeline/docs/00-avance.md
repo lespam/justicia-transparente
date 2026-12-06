@@ -40,6 +40,7 @@ Verde: terminado. Azul: recién terminado (3c). Gris: siguiente.
 | 3a · Cosecha | Terminado | 20 sentencias reales descubiertas y descargadas | [03a](03a-cosecha.md) |
 | 3b · Procesamiento | Terminado | 19 indexadas, 1 en revisión; ~2,000 nombres tapados | [03b](03b-procesamiento.md) |
 | 3c · API | Terminado | 5 endpoints; búsqueda sin acentos; rol de solo lectura | [03c](03c-api.md) |
+| 4a · Reconocimiento de estados | En curso | 8 portales con sentencias; 19 inalcanzables desde la nube | [04](04-reconocimiento-estados.md) |
 | 4 · Orquestación | Siguiente | Corridas automáticas en contenedores | — |
 | 5 · Mantenimiento | Pendiente | Carga histórica, más estados, monitoreo | — |
 
